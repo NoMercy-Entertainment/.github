@@ -5,8 +5,9 @@ FAILED_MAX_AGE_DAYS=7
 KEEP_SUCCESSFUL=1
 SUCCESS_MAX_AGE_DAYS=14
 
-# Fillz owns these repos and sets their own policy.
-SKIP_REPOS="nomercy-ci nomercy-github-runner nomercy-ffmpeg nomercy-ffmpeg-secrets nomercy-whisper-gguf-models nomercy-whisper-models"
+# Repos the cleanup leaves alone (space-separated names). Empty: every org repo
+# follows the policy above. Fillz's repos were skipped from #56 until .github#57.
+SKIP_REPOS=""
 
 # skip_repo <owner/name>: true when the cleanup must leave the repo alone.
 skip_repo() {

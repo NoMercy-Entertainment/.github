@@ -40,11 +40,11 @@ class ShouldDeleteTest(unittest.TestCase):
 
 
 class SkipRepoTest(unittest.TestCase):
-    def test_fillz_repos_are_skipped(self):
+    def test_fillz_repos_are_cleaned(self):
         for name in ("nomercy-ci", "nomercy-github-runner", "nomercy-ffmpeg",
                      "nomercy-ffmpeg-secrets", "nomercy-whisper-gguf-models",
                      "nomercy-whisper-models"):
-            self.assertEqual(run(f"skip_repo NoMercy-Entertainment/{name}"), "yes", name)
+            self.assertEqual(run(f"skip_repo NoMercy-Entertainment/{name}"), "no", name)
 
     def test_other_repos_are_cleaned(self):
         self.assertEqual(run("skip_repo NoMercy-Entertainment/nomercy-media-server"), "no")
