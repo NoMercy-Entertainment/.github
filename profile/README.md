@@ -26,10 +26,10 @@
 | Repository | Description |
 |:--|:--|
 | [**NoMercy MediaServer**](https://github.com/NoMercy-Entertainment/nomercy-media-server) | The flagship media server — encode, organize, and stream your personal library |
-| [**NoMercy Video Player**](https://github.com/NoMercy-Entertainment/nomercy-video-player) | Headless, event-driven video player (no UI — bring your own) |
-| [**NoMercy Music Player**](https://github.com/NoMercy-Entertainment/nomercy-music-player) | Headless music player with spectrum analyzer support |
-| [**NoMercy Cast Player**](https://github.com/NoMercy-Entertainment/nomercy-cast-player) | Chromecast integration for the music player |
-| [**Media Session**](https://github.com/NoMercy-Entertainment/nomercy-media-session) | Media Session API for Capacitor and web |
+| [**NoMercy Video Player**](https://github.com/NoMercy-Entertainment/nomercy-player-web/tree/master/packages/video-player) | Headless, event-driven video player (no UI — bring your own) |
+| [**NoMercy Music Player**](https://github.com/NoMercy-Entertainment/nomercy-player-web/tree/master/packages/music-player) | Headless music player with spectrum analyzer support |
+| [**NoMercy Cast Player**](https://github.com/NoMercy-Entertainment/nomercy-app-web) | Chromecast integration for the music player |
+| [**Media Session**](https://github.com/NoMercy-Entertainment/nomercy-player-web/tree/master/packages/media-session) | Media Session API for Capacitor and web |
 | [**NoMercy Stack**](https://github.com/NoMercy-Entertainment/nomercy-stack) | Docker-based infrastructure for deploying NoMercy services |
 | [**NoMercy FFMpeg**](https://github.com/NoMercy-Entertainment/nomercy-ffmpeg) | Custom FFmpeg builds for advanced media processing |
 | [**NoMercy Tesseract**](https://github.com/NoMercy-Entertainment/nomercy-tesseract) | OCR via Tesseract for media metadata extraction |
